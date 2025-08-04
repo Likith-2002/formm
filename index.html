@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form >
+        <fieldset>
+
+            <legend>STUDENT FORM</legend> <br>
+            <label for="Name:">Full name: </label>
+            <input type="text" id ="Name" maxlength="20" placeholder="Enter your full name "> (max 20 char a-z and A-Z)
+             <br> 
+             <br>
+            <label for="LN">Last name:</label>
+            <input type="text" id="LN" maxlength="20" placeholder="Enter your last name "> (max 20 char a-z and A-Z)
+            <br>
+            <br>
+            <label for="DOB">Date of Birth :</label>
+            <input type="text" placeholder="YYYY/MM/DD" id="DOB">
+            <br>
+            <br>
+            <label for="GDR">Gender :</label>
+            Male<input type="radio"  name="GDR">
+            Female<input type="radio"  name="GDR">
+
+              <br>
+            <br>
+            <label for="Mid">Email-id :</label>
+            <input type="text" id="Mid" placeholder="Enter your Email-id">
+            <br>
+            <br>
+           <label for="mob">Mobile No :</label>
+            <input type="text" id="mob" maxlength="10" placeholder="+91XXXXXXXX">
+            <br>
+            <br>
+           <label for="add">Address :</label>
+            <textarea name="" id="add"></textarea>
+            <br><br>
+            <label for="cty">city :</label>
+            <input type="text" id="cty" placeholder="District">
+            <br><br>
+            <label for="PC">Pincode :</label>
+            <input  name="" id="PC" placeholder="56XXXX"> (6 digit)
+            <br><br>
+            <label for="ST">State :</label> 
+            <input   id="ST" placeholder="KARUNADU">
+            <br><br>
+            <label for="CT">Country</label>
+            <input type="text" id="CT" placeholder="IND">
+                 <br><br>
+            <label for="HB">Hobbies :</label> 
+            <input type="radio" name="HB">Drawing 
+            <input type="radio" name="HB">singing
+            <input type="radio" name="HB">Dancing
+           <input type="radio" name="HB">Other
+           <input type="text"id="HB" placeholder="Entre your hobbies">
+            <br><br>
+            <label for="CRS">Courses Applied  For :</label> <br>
+            <input type="radio" name="CRS">BCA
+            <input type="radio" name="CRS">B.com
+            <input type="radio" name="CRS">B.sc
+            <input type="radio" name="CRS">B.A 
+            <br><br>
+            <label for="">Qualification:</label>
+            <table border="1" cellspacing="5" cellpadding="5">
+            <tr>
+                <th>sl.no</th>
+                <th>examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passout</th>               
+            </tr>
+            <tr>
+                <td>1</td>
+                <td><input type="text" placeholder="Enter your examination"></td>
+                <td><input type="text" placeholder="Enter your Board"></td>
+                <td><input type="text" placeholder="Enter your Percentage"></td>
+                <td><input type="text" placeholder="Enter year of passing"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><input type="text" placeholder="Enter your examination"></td>
+                <td><input type="text" placeholder="Enter your Board"></td>
+                <td><input type="text" placeholder="Enter your Percentage"></td>
+                <td><input type="text" placeholder="Enter year of passing"></td>
+            </tr>
+            </table>
+        
+             <br>
+            <center><button>Preview</button> <button>Reset</button></center>
+            <br>
+            <center><button>Submit</button></center>
+
+        </fieldset>
+    </form>
+    
+</body>
+</html>
